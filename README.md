@@ -30,7 +30,7 @@ Selain itu, diperlukan beberapa package pendukung untuk menjalankan environment 
 Pastikan package simulasi robot telah berhasil di-build dan dijalankan terlebih dahulu, serta topic, node, dan komponen pendukung lainnya sudah aktif dan dapat terdeteksi. Setelah itu, lakukan build pada package ini dengan langkah-langkah berikut:  
 ```
 cd your_ros2_workspace/src
-git clone https://github.com/dsyahput/re703_behavior_tree_robot_control.git
+git clone https://github.com/sciencts/re703_behavior_tree_robot_control.git
 cd ..
 colcon build
 ```
